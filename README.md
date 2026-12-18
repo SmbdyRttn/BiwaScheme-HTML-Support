@@ -10,7 +10,7 @@ extension, including `.scm` and `.ss`. Constructor identifiers ending in `%`, su
 the `entity.name.type.class.biwascheme` scope. This complements
 BiwaScheme Interop 0.8.3-interop.2. Theme settings determine the colors.
 
-Example:
+Example (Monokai Dimmed):
 
 
 
