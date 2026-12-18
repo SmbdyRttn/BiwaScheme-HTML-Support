@@ -11,6 +11,18 @@ the `entity.name.type.class.biwascheme` scope. This complements
 BiwaScheme Interop 0.8.3-interop.2. Theme settings determine the colors.
 
 Example:
+
+
+
+
+
+
+
+
+
+
+
+
 ![Biwascheme HTML Image](biwascheme-html.png)
 
 Works with both `text.html.basic` and `text.html.derivative` root grammar
