@@ -11,13 +11,7 @@ the `entity.name.type.class.biwascheme` scope. This complements
 BiwaScheme Interop 0.8.3-interop.2. Theme settings determine the colors.
 
 Example:
-
-```html
-<script type="text/biwascheme">
-  (define document (js-eval "document"))
-  (js-invoke document get-element-by-id "chat")
-</script>
-```
+[](biwascheme-html.png)
 
 Works with both `text.html.basic` and `text.html.derivative` root grammar
 scopes. The grammar recognizes quoted, single-line opening script tags with
