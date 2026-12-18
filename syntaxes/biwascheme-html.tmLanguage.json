@@ -1,0 +1,20 @@
+{
+  "scopeName": "biwascheme.html.injection",
+  "injectionSelector": "L:text.html -comment -string -meta.embedded",
+  "patterns": [
+    {
+      "begin": "(?i)<script\\b(?=[^>]*\\btype\\s*=\\s*(?:\"text/biwascheme\"|'text/biwascheme'))[^>]*>",
+      "end": "(?i)</script\\s*>",
+      "beginCaptures": {
+        "0": { "name": "meta.tag.script.begin.html" }
+      },
+      "endCaptures": {
+        "0": { "name": "meta.tag.script.end.html" }
+      },
+      "contentName": "meta.embedded.block.scheme",
+      "patterns": [
+        { "include": "source.scheme" }
+      ]
+    }
+  ]
+}

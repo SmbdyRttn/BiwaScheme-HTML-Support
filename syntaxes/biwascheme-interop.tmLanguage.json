@@ -1,0 +1,14 @@
+{
+  "scopeName": "biwascheme.interop.injection",
+  "injectionSelector": "L:source.scheme -comment -string, L:meta.embedded.block.scheme -comment -string",
+  "patterns": [
+    {
+      "match": "(?<![\\p{L}\\p{N}!$%&*+\\-./:<=>?@^_~])[A-Za-z_$][A-Za-z0-9_$]*(?:-[A-Za-z0-9_$]+)*%(?![\\p{L}\\p{N}!$%&*+\\-./:<=>?@^_~])",
+      "name": "entity.name.type.class.biwascheme"
+    },
+    {
+      "match": "(?<![\\p{L}\\p{N}!$%&*+\\-./:<=>?@^_~])js-[\\p{L}\\p{N}!$%&*+\\-./:<=>?@^_~]+",
+      "name": "support.function.interop.biwascheme"
+    }
+  ]
+}
