@@ -1,0 +1,41 @@
+{
+  "name": "biwascheme-html",
+  "displayName": "BiwaScheme HTML Support",
+  "description": "Highlight BiwaScheme scripts in HTML and JavaScript interoperability identifiers in Scheme.",
+  "publisher": "local",
+  "version": "0.0.6",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "extensionDependencies": [
+    "jeandeaual.scheme"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "biwascheme.html.injection",
+        "path": "./syntaxes/biwascheme-html.tmLanguage.json",
+        "injectTo": [
+          "text.html.basic",
+          "text.html.derivative"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.block.scheme": "scheme"
+        }
+      },
+      {
+        "scopeName": "biwascheme.interop.injection",
+        "path": "./syntaxes/biwascheme-interop.tmLanguage.json",
+        "injectTo": [
+          "source.scheme",
+          "text.html.basic",
+          "text.html.derivative"
+        ]
+      }
+    ]
+  },
+  "icon": "icon.png"
+}
